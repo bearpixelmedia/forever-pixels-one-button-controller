@@ -12,6 +12,8 @@ Download the main addon ZIP from [GitHub Releases](https://github.com/bearpixelm
 
 Use **Edit bindings** to apply a controller preset or assign individual cells. Pick **Account** or **Character** in the suite’s **Profiles** tab. Binding edits and capture are available outside combat.
 
+![One Button Pad listed on the Forever Pixels dashboard](branding/forever-pixels-dashboard.png)
+
 ![Three-step controller setup guide](branding/controller-setup.png)
 
 ## Upgrading from Forever One Button - Pad
