@@ -1,0 +1,9 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Forever Pixels: One Button Pad Migration
+## Notes: Makes legacy controller preferences available to the new module.
+## IconTexture: Interface\AddOns\ForeverPixels\Media\Logo
+## Dependencies: ForeverPixels
+## SavedVariables: ForeverOneButtonPadDB
+
+Migration.lua

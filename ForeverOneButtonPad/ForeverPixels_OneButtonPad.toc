@@ -1,0 +1,27 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Forever Pixels: One Button Pad
+## Notes: Highlights Forever One Button suggestions on the native gamepad action bars. Optional paddle bindings connect to the separate grid.
+## Author: Bear Pixel Media
+## Version: 2.0.0
+## SavedVariables: ForeverPixelsOneButtonPadMigration
+## Dependencies: ForeverPixels
+## X-ForeverPixels-API: 1
+## OptionalDeps: ForeverOneButton, ForeverOneButtonPad
+## Category: Action Bars
+## IconTexture: Interface\AddOns\ForeverPixels\Media\Logo
+## X-License: GPL-3.0-or-later
+## X-Website: https://bearpixelmedia.com
+
+Core\Init.lua
+Core\Pad.lua
+Core\Settings.lua
+Core\Bridge.lua
+Core\Bindings.lua
+UI\Hint.lua
+UI\NativeSuggestions.lua
+UI\Options.lua
+Core\Check.lua
+Core\Commands.lua
+Core\Profiles.lua
+Core\Events.lua
